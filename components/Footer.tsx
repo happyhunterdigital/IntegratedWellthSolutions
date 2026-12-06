@@ -1,6 +1,7 @@
 import React from 'react';
 import { Facebook, Instagram, ArrowRight, Users } from 'lucide-react';
 import { NAV_LINKS } from '../constants';
+import { openCookieSettings } from '../src/consent';
 
 const TikTokIcon = ({ size = 20 }: { size?: number }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -39,6 +40,11 @@ const Footer: React.FC = () => {
               <li><a href="#privacy" className="hover:text-brand-gold transition-colors">Privacy Policy</a></li>
               <li><button className="hover:text-brand-gold transition-colors">Terms of Service</button></li>
               <li><button className="hover:text-brand-gold transition-colors">PAIA Manual</button></li>
+              <li>
+                <button onClick={openCookieSettings} className="hover:text-brand-gold transition-colors">
+                  Cookie Settings
+                </button>
+              </li>
             </ul>
           </div>
 
